@@ -355,10 +355,14 @@ export const about = {
     'Applications Mobiles',
     'Innovation Numérique'
   ],
-  achievements: []
+  achievements: [
+    'Sortie Major en premier année de mon institut',
+    'Sélectionnée parmi les 5 meilleurs étudiants de l\'année 2021/2022 au de mon institut'
+  ]
 };
 
 export const languages = [
+  { name: 'Wolof', level: 'Langue maternelle' },
   { name: 'Français', level: 'Courant' },
   { name: 'Anglais', level: 'Intermédiaire' }
 ];

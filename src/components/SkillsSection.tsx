@@ -10,19 +10,24 @@ const getSkillColor = (skillName: string): string => {
     'CSS': 'bg-blue-500',
     'JavaScript': 'bg-yellow-500',
     'React': 'bg-cyan-500',
+    'WordPress': 'bg-blue-600',
     'Java': 'bg-red-500',
     'Python': 'bg-green-500',
     'PHP': 'bg-indigo-500',
-    'C/C++': 'bg-gray-500',
+    'C': 'bg-gray-600',
+    'C++': 'bg-gray-500',
     'Git': 'bg-orange-600',
     'Gestion de Projet': 'bg-purple-500',
     'Design UI/UX': 'bg-pink-500',
+    'Infographie': 'bg-purple-600',
     'Communication': 'bg-blue-400',
     'Travail d\'équipe': 'bg-green-400',
     'Autonomie': 'bg-yellow-400',
-    'Résolution de problèmes': 'bg-red-400'
+    'Résolution de problèmes': 'bg-red-400',
+    'Rigueur': 'bg-indigo-400',
+    'Polyvalence': 'bg-teal-400'
   };
-  
+
   return colorMap[skillName] || 'bg-primary-500';
 };
 
@@ -90,7 +95,15 @@ const getSkillLogo = (skillName: string) => {
           </svg>
         </div>
       );
-    case 'C/C++':
+    case 'C':
+      return (
+        <div className="flex-shrink-0 w-10 h-10 text-gray-600 dark:text-gray-400">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.5 15.97l.41 2.44c-.26.14-.68.27-1.24.39-.57.13-1.24.2-2.01.2-2.21-.04-3.87-.7-4.98-1.96C1.56 15.77 1 14.16 1 12.21c.05-2.31.72-4.08 2-5.32C4.32 5.64 5.96 5 7.94 5c.75 0 1.4.07 1.94.19s.94.25 1.2.4l-.58 2.49-1.06-.34c-.4-.1-.86-.15-1.39-.15-1.16-.01-2.12.36-2.87 1.1-.76.74-1.14 1.85-1.18 3.34.01 1.36.37 2.42 1.08 3.2.71.77 1.7 1.17 2.99 1.18l1.33-.12c.43-.08.79-.19 1.1-.32z"/>
+          </svg>
+        </div>
+      );
+    case 'C++':
       return (
         <div className="flex-shrink-0 w-10 h-10 text-gray-500 dark:text-gray-400">
           <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -105,6 +118,41 @@ const getSkillLogo = (skillName: string) => {
         <div className="flex-shrink-0 w-10 h-10 text-orange-600 dark:text-orange-500">
           <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
             <path d="M23.546 10.93 13.067.452a1.55 1.55 0 0 0-2.188 0L8.708 2.627l2.76 2.76a1.838 1.838 0 0 1 2.326 2.342l2.658 2.66a1.838 1.838 0 0 1 1.9 1.9c0 .391-.139.75-.38 1.027a1.834 1.834 0 1 1-2.311-2.31L13.9 9.25v6.934a1.83 1.83 0 0 1 .485.345 1.835 1.835 0 0 1-2.6 2.6 1.833 1.833 0 0 1 0-2.6c.182-.18.405-.313.642-.408V9.112a1.833 1.833 0 0 1-.999-2.404L8.83 4.113l-8.38 8.38a1.55 1.55 0 0 0 0 2.188l10.48 10.48a1.55 1.55 0 0 0 2.188 0l10.427-10.428a1.55 1.55 0 0 0 0-2.187" />
+          </svg>
+        </div>
+      );
+    case 'WordPress':
+      return (
+        <div className="flex-shrink-0 w-10 h-10 text-blue-600 dark:text-blue-400">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/>
+          </svg>
+        </div>
+      );
+    case 'Infographie':
+      return (
+        <div className="flex-shrink-0 w-10 h-10 text-purple-600 dark:text-purple-400">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 8a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0"/>
+            <path d="M7.5 3.5V8H12m3-2.5h6m-6 5h4M3 20l5-4l5 2l8-4"/>
+          </svg>
+        </div>
+      );
+    case 'Rigueur':
+      return (
+        <div className="flex-shrink-0 w-10 h-10 text-indigo-600 dark:text-indigo-400">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="m12 4.2 8.8 15.3H3.2Zm0 5.8v4m0 2.8h.01"/>
+          </svg>
+        </div>
+      );
+    case 'Polyvalence':
+      return (
+        <div className="flex-shrink-0 w-10 h-10 text-teal-600 dark:text-teal-400">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3.5 12a8.5 8.5 0 0 1 16-4"/>
+            <path d="M20.25 5.25L19.5 8l-2.75-.75M20.5 12a8.5 8.5 0 0 1-16 4"/>
+            <path d="M3.75 18.75L4.5 16l2.75.75M10 12a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/>
           </svg>
         </div>
       );
